@@ -1,0 +1,94 @@
+/* ===== HALAMAN REGISTRASI ===== */
+
+/* Reset dasar */
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background */
+.register-page{
+background: linear-gradient(135deg, #0fafb4, #0c9ca0);
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+/* Card form */
+.register-form{
+background: #ffffff;
+padding: 35px 30px;
+width: 350px;
+border-radius: 15px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Judul */
+.register-title{
+position: absolute;
+top: 70px;
+width: 100%;
+text-align: center;
+color: white;
+font-size: 30px;
+font-weight: bold;
+letter-spacing: 1px;
+}
+
+/* Hilangkan bullet list */
+.register-form ul{
+list-style: none;
+}
+
+/* Jarak tiap item */
+.register-form li{
+margin-bottom: 18px;
+}
+
+/* Label */
+.register-form label{
+display: block;
+margin-bottom: 6px;
+font-size: 14px;
+color: #333;
+}
+
+/* Input */
+.register-form input{
+width: 100%;
+padding: 10px 12px;
+border: 1px solid #34babe;
+border-radius: 8px;
+font-size: 14px;
+transition: 0.3s;
+}
+
+/* Focus effect */
+.register-form input:focus{
+outline: none;
+border-color: #0fafb4;
+box-shadow: 0 0 6px rgba(15,175,180,0.3);
+}
+
+/* Button */
+.register-form button{
+width: 100%;
+padding: 12px;
+border: none;
+border-radius: 8px;
+background: linear-gradient(135deg,#0fafb4,#0c9ca0);
+color: white;
+font-size: 15px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+
+/* Hover button */
+.register-form button:hover{
+transform: translateY(-2px);
+box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}

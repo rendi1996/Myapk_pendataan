@@ -1,0 +1,160 @@
+/* ================================
+   RESET DASAR HALAMAN
+================================ */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+
+/* ================================
+   CONTAINER TENGAH HALAMAN
+================================ */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* tengah vertikal */
+    align-items: center;       /* tengah horizontal */
+    min-height: 100vh;
+}
+
+
+/* ================================
+   JUDUL HALAMAN
+================================ */
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 28px;
+}
+
+
+/* ================================
+   LINK (Tambah | Logout | Cetak)
+================================ */
+a {
+    text-decoration: none;
+    color: #0fafb4;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+a:hover {
+    color: #0c9ca0;
+}
+
+
+/* ================================
+   FORM PENCARIAN
+================================ */
+#searchForm {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+#searchForm input[type="text"] {
+    width: 250px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px 0 0 6px;
+    font-size: 14px;
+}
+
+#searchForm button {
+    padding: 10px 20px;
+    border: none;
+    background: #0fafb4;
+    color: white;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+}
+
+#searchForm button:hover {
+    background: #0c9ca0;
+}
+
+
+/* ================================
+   TABEL DATA PELANGGAN
+================================ */
+table {
+    width: 90%;
+    margin: 0 auto 40px auto;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Header tabel */
+table th {
+    padding: 12px 15px;
+    background-color: #0fafb4;
+    color: white;
+    text-align: center;
+}
+
+/* Isi tabel */
+table td {
+    padding: 12px 15px;
+    text-align: center;
+}
+
+/* Baris genap */
+table tr:nth-child(even) {
+    background-color: #f4f6f8;
+}
+
+/* Hover baris */
+table tr:hover {
+    background-color: #e0f7f9;
+}
+
+
+/* ================================
+   GAMBAR DI TABEL
+================================ */
+img {
+    border-radius: 5px;
+}
+
+
+/* ================================
+   PREVIEW GAMBAR (FORM TAMBAH/EDIT)
+================================ */
+.preview-wrapper {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.preview-wrapper img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    padding: 4px;
+    background: #f9f9f9;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+/* ================================
+   INPUT FILE CUSTOM
+================================ */
+input[type="file"] {
+    padding: 8px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Hover input file (fix typo spasi) */
+input[type="file"]:hover {
+    border-color: #0fafb4;
+}

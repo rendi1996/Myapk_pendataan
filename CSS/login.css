@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background */
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0fafb4, #0c9ca0);
+}
+
+/* Judul */
+h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Card Login */
+.login-card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 40px;
+    width: 320px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+/* List */
+ul {
+    list-style: none;
+}
+
+/* Label */
+label {
+    color: white;
+    font-size: 14px;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 18px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #0fafb4,#0c9ca0);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Pesan Error Login */
+.error {
+    color: #050303;
+    background: rgba(126, 46, 46, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    font-style: italic;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 14px;
+    animation: shake 0.3s;
+}
+
+    /* Efek getar saat error */
+    @keyframes shake {
+        0% { transform: translateX(0); }
+        25% { transform: translateX(-5px); }
+        50% { transform: translateX(5px); }
+        75% { transform: translateX(-5px); }
+        100% { transform: translateX(0); }
+    }
+
+    /* ===== MENU CHECKBOX ===== */
+    
+    .remember-item{
+        display: flex;
+        align-items: center;
+        gap: 8px;              /* jarak tulisan & checkbox */
+    }
+
+    /* Override input global */
+    .remember-item input{
+        width: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Ukuran checkbox */
+    .remember-item input[type="checkbox"]{
+        width: 16px;
+        height: 16px;
+        cursor: pointer;
+    }

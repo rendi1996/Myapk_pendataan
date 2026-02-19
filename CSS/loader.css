@@ -1,0 +1,13 @@
+.loader{
+    width: 50px;
+    z-index: 1;
+    display: none;
+}
+
+/* print pdf */
+@media print {
+    .logout{
+        display: none;
+    }
+    
+}
